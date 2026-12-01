@@ -30,3 +30,4 @@ For AI agents and applications, see [`AI_CONTEXT.md`](./AI_CONTEXT.md) for instr
 Messaging evolves alongside our products, customers, and market. Make changes to the canonical source here rather than creating parallel sources of truth elsewhere.
 
 For material changes to positioning, terminology, claims, or product messaging, open a pull request for review. Before contributing, confirm that everything being added is appropriate for public disclosure.
+
