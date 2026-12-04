@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-11-12 |
-| Last reviewed | 2026-11-12 |
+| Last reviewed | 2026-12-04 |
 | Category | Competitive for coding agent workflows; complementary through Claude models, with potential workspace integration |
 
 *(Claude Managed Agents is Anthropic's platform for configuring and running agents. Customers can use Anthropic-hosted service and sandboxes, host only the sandboxes, or host the service and sandboxes themselves ([hosting options](https://platform.claude.com/docs/en/managed-agents/self-hosted)). The self-hosted service entered private beta on November 12, 2026 ([Anthropic announcement](https://claude.com/resources/articles/self-hosted-claude-managed-agents), [dated articles index](https://claude.com/resources/articles)). It is a different product from Claude Code and its self-hosted environments, covered in [Coder and Claude Code](./claude-code.md).)*

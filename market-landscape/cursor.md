@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-09-28 |
-| Last reviewed | 2026-11-06 |
+| Last reviewed | 2026-12-04 |
 | Category | Complementary |
 
 *Cursor is made by Anysphere, Inc., which SpaceX acquired in August 2026 ([Cursor blog](https://cursor.com/blog/joining-spacex)). The product name is unchanged.*

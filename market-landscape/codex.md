@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-09-28 |
-| Last reviewed | 2026-11-06 |
+| Last reviewed | 2026-12-04 |
 | Category | Competitive (Codex cloud) and Complementary (Codex CLI, IDE extension, Remote SSH) |
 
 *(On July 9, 2026, OpenAI merged the standalone Codex desktop app into the new ChatGPT desktop app, where Codex remains a dedicated coding mode ([OpenAI](https://learn.chatgpt.com/docs/whats-new)). The Codex CLI, IDE extension, and Codex cloud keep the Codex name.)*

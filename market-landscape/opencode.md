@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-09-28 |
-| Last reviewed | 2026-11-06 |
+| Last reviewed | 2026-12-04 |
 | Category | Complementary |
 
 *OpenCode is built by Anomaly, the team behind SST. Its repository moved from `github.com/sst/opencode`, which now redirects, to [github.com/anomalyco/opencode](https://github.com/anomalyco/opencode). A separate, earlier Go project at [github.com/opencode-ai/opencode](https://github.com/opencode-ai/opencode) shares the name. This page covers the Anomaly project.*

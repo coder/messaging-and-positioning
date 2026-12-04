@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-11-10 |
-| Last reviewed | 2026-11-10 |
+| Last reviewed | 2026-12-04 |
 | Category | Complementary |
 
 *(AWS announced Nitro Sandboxes on 2026-11-09 for [Amazon EKS pods, Amazon ECS tasks, and lightweight VMs on EC2](https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/). This comparison treats the runtime as complementary: it supplies an isolation boundary underneath workload orchestration, not an integrated development platform. AWS also publishes agent and IDE blueprints that create an indirect, build-versus-buy alternative to Coder. This page focuses on EKS and Kubernetes-based Coder workspaces. A Coder–Nitro configuration is a proposed integration, not established interoperability.)*
