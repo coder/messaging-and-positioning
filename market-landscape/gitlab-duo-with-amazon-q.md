@@ -78,3 +78,4 @@ GitLab is the source control and CI/CD platform that Coder workspaces and Coder 
 - **[Git Providers, Coder Agents Platform Controls, Coder Docs](https://coder.com/docs/ai-coder/agents/platform-controls/git-providers).** Primary. Coder Agents GitLab merge request support and scopes. Accessed 2026-09-28.
 - **[Air-gapped Deployments, Coder Docs](https://coder.com/docs/install/airgap).** Primary. Coder air-gapped support. Accessed 2026-09-28.
 - **[Coder Agents Message House](../products/coder-agents/message-house.md), [Why Coder](../company/why-coder.md).** Primary (Coder's vetted positioning). Coder Agents architecture, model support, and cloud neutrality. Accessed 2026-09-28.
+- **[Comparing Coder with Other Development Environments, coder.com](https://coder.com/solutions/workspaces/compare#gitlab-duo-with-amazon-q).** Primary. Coder's public comparison page, GitLab Duo with Amazon Q section. Accessed 2026-12-04.

@@ -121,3 +121,4 @@ Daytona is a managed execution cloud for agents, built around an API for fast, p
 - **[Coder Workspaces solution page](https://coder.com/solutions/workspaces).** IDE support, roles, SSO, templates. Primary. Accessed 2026-09-28.
 - **[Coder pricing](https://coder.com/pricing).** Editions, agent limits, and workspace OS support. Primary. Accessed 2026-09-28.
 - **[Coder AI Governance message house](../products/coder-ai-governance/message-house.md) and [Packaging](../company/packaging.md).** AI Governance included with Premium, not sold separately. Primary (this repository). Accessed 2026-09-28.
+- **[Comparing Coder with Other Development Environments](https://coder.com/solutions/workspaces/compare#devpod-daytona).** Coder's public comparison page, DevPod and Daytona section. Primary. Accessed 2026-12-04.

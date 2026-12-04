@@ -98,3 +98,4 @@ Cursor provides the AI coding experience, agent orchestration, and inference, an
 - **[coder.com/pricing](https://coder.com/pricing).** Primary. Editions and AI Premium. Accessed 2026-09-28.
 - **[coder/coder README](https://github.com/coder/coder).** Primary. Platform architecture, Coder Agents. Accessed 2026-09-28.
 - **Repository files: [Agent Relay for Cursor FAQ](../products/coder-agent-relay/cursor-faq.md), [Agent Relay message house](../products/coder-agent-relay/message-house.md), [Why Coder](../company/why-coder.md), [Message house](../company/message-house.md), [AI Governance message house](../products/coder-ai-governance/message-house.md), [Packaging](../company/packaging.md).** Primary. Coder positioning. Accessed 2026-09-28.
+- **[Coder: Self-Hosted Alternative to Cursor Agents](https://coder.com/solutions/agents/compare-cursor).** Primary. Coder's public comparison of Coder Agents and Cursor Agents. Accessed 2026-12-04.

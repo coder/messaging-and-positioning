@@ -97,3 +97,4 @@ GitHub Codespaces is a GitHub-hosted cloud development environment attached to G
 - **[Coder pricing](https://coder.com/pricing).** Editions. Primary. Accessed 2026-09-28.
 - **[Coder Workspaces message house](../products/coder-workspaces/message-house.md), [Why Coder](../company/why-coder.md), [Message House](../company/message-house.md).** Coder positioning, deployment targets, Git providers, governance features. Primary (Coder). Accessed 2026-09-28.
 - **[Template optimization (Coder Docs)](https://coder.com/docs/@main/ai-coder/agents/platform-controls/template-optimization#configure-network-boundaries).** Template-defined network boundaries for workspaces. Primary. Accessed 2026-10-29.
+- **[Comparing Coder with Other Development Environments (coder.com)](https://coder.com/solutions/workspaces/compare#github-codespaces).** Coder's public comparison page, GitHub Codespaces section. Primary (Coder). Accessed 2026-12-04.

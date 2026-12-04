@@ -111,3 +111,4 @@ Ona is a vendor-operated platform for running background agents, now part of Ope
 - **[Coder Ona alternative page](https://coder.com/solutions/workspaces/ona-alternative).** Coder's public comparison with Ona for teams moving off Ona or evaluating Coder against Ona Enterprise. Primary. Accessed 2026-11-06.
 - **[coder/coder on GitHub](https://github.com/coder/coder).** Third-party agent support. Primary. Accessed 2026-09-28.
 - **[Coder Workspaces message house](../products/coder-workspaces/message-house.md), [Coder Agents message house](../products/coder-agents/message-house.md), [Why Coder](../company/why-coder.md).** Coder positioning. Primary (this repository). Accessed 2026-09-28.
+- **[Comparing Coder with Other Development Environments](https://coder.com/solutions/workspaces/compare#ona-formerly-gitpod).** Coder's public comparison page, Ona (formerly Gitpod) section. Primary. Accessed 2026-12-04.
