@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-09-28 |
-| Last reviewed | 2026-11-06 |
+| Last reviewed | 2026-12-04 |
 | Category | Complementary |
 
 *OpenCode is built by Anomaly, the team behind SST. Its repository moved from `github.com/sst/opencode`, which now redirects, to [github.com/anomalyco/opencode](https://github.com/anomalyco/opencode). A separate, earlier Go project at [github.com/opencode-ai/opencode](https://github.com/opencode-ai/opencode) shares the name. This page covers the Anomaly project.*
@@ -22,7 +22,7 @@ OpenCode is an open-source, model-agnostic coding agent, and Coder provides the 
 ## Coder's Strengths Here
 
 - **A governed place to run the agent.** Coder workspaces are defined with Terraform and connected through a secure WireGuard tunnel on self-hosted infrastructure ([coder/coder](https://github.com/coder/coder)), so OpenCode runs with the same tools and access controls as every other workspace instead of with a developer's laptop permissions.
-- **Packaged OpenCode integration.** The Coder Registry lists an OpenCode module for templates ([Coder Registry](https://registry.coder.com/modules)). It builds on Coder's AgentAPI module to expose OpenCode as a web app and an optional CLI app in the workspace ([module source](https://github.com/coder/registry/blob/main/registry/coder-labs/modules/opencode/main.tf)).
+- **Packaged OpenCode integration.** The Coder Registry lists an OpenCode module for templates ([Coder Registry](https://registry.coder.com/modules)). Since v1 it only installs and configures OpenCode 2, so templates add their own app, and v0.x keeps AgentAPI and Coder Tasks ([module](https://github.com/coder/registry/tree/main/registry/coder-labs/modules/opencode)).
 - **Centralized LLM audit across every agent.** AI Gateway provides audit trails of prompts, token usage, and tool invocations ([Coder docs](https://coder.com/docs/ai-coder/ai-governance)). OpenCode connects by setting custom base URLs for its Anthropic and OpenAI providers ([Coder docs](https://coder.com/docs/ai-coder/ai-gateway/clients/opencode)). The same gateway covers Claude Code, Codex, Cline, and other clients ([Coder docs](https://coder.com/docs/ai-coder/ai-gateway/clients)).
 - **Spend enforcement.** AI Gateway cost controls stop a user's gateway-routed requests once spend reaches a budget and report approximate spend per user and group ([Coder docs](https://coder.com/docs/ai-coder/ai-gateway/cost-controls)).
 - **Network enforcement outside the agent's own config.** Platform teams decide in the template what each workspace can reach, using network controls their infrastructure already provides, such as Kubernetes network policies, security groups, or egress proxies ([Coder docs](https://coder.com/docs/tutorials/best-practices/security-best-practices#outbound-network-access)). The policy applies to the workspace, so it covers OpenCode and any other agent or tool running there, and teams can block direct provider endpoints so AI Gateway is the only route to a model ([Coder docs](https://coder.com/docs/ai-coder/agents/platform-controls/template-optimization#configure-network-boundaries)).
@@ -50,7 +50,7 @@ OpenCode is an open-source, model-agnostic coding agent, and Coder provides the 
 
 ## Known Limitations in OpenCode's Approach
 
-- **Permissions default to open (as of 2026-09-28).** By default, all tools are enabled and don't need permission to run ([OpenCode tools](https://opencode.ai/docs/tools/)). Most permissions default to allow, while `doom_loop` and `external_directory` default to ask ([OpenCode permissions](https://opencode.ai/docs/permissions/)). These controls apply to the agent's own tool calls. Coder's guidance is that network-level boundaries are firmer than restricting individual commands, since an agent can reach the same result through other commands ([Coder docs](https://coder.com/docs/ai-coder/agents/platform-controls/template-optimization)). Running OpenCode in a network-restricted workspace adds that layer.
+- **Permissions default to open (as of 2026-12-04).** Every OpenCode 2 agent starts from an allow-all base policy that asks only before reading `.env` files, and paths outside the project are not prompted unless a rule is added ([OpenCode permissions](https://opencode.ai/docs/permissions/)). These controls apply to the agent's own tool calls. Coder's guidance is that network-level boundaries are firmer than restricting individual commands, since an agent can reach the same result through other commands ([Coder docs](https://coder.com/docs/ai-coder/agents/platform-controls/template-optimization)). Running OpenCode in a network-restricted workspace adds that layer.
 - **Credentials live in the workspace when OpenCode runs there (as of 2026-09-28).** Coder's OpenCode setup for AI Gateway places a Coder API token in the OpenCode config and provider keys in `auth.json` ([Coder docs](https://coder.com/docs/ai-coder/ai-gateway/clients/opencode)). By contrast, Coder Agents keeps LLM credentials in the control plane ([coder/coder](https://github.com/coder/coder)).
 - **Documented AI Gateway coverage (as of 2026-10-29).** Coder's OpenCode client guide covers the Anthropic and OpenAI providers and custom models through a Bedrock Mantle provider ([Coder docs](https://coder.com/docs/@main/ai-coder/ai-gateway/clients/opencode#custom-models-through-bedrock-mantle)). Other OpenCode providers aren't covered in that guide.
 
@@ -79,7 +79,7 @@ OpenCode is an open-source, model-agnostic coding agent, and Coder provides the 
 - **[OpenCode Zen docs](https://opencode.ai/docs/zen/) and [Zen page](https://opencode.ai/zen).** Zen model service, US and EU hosting, pricing model. Primary. Accessed 2026-10-29.
 - **[OpenCode Go](https://opencode.ai/go).** Go and Go Plus pricing. Primary. Accessed 2026-09-28.
 - **[OpenCode Console docs](https://opencode.ai/v2/docs/console/), [Providers](https://opencode.ai/v2/docs/console/providers/), [Harnesses](https://opencode.ai/v2/docs/console/harnesses/), and [Budgets](https://opencode.ai/v2/docs/console/budgets/).** Hosted team gateway, credential storage, member budgets, team-wide policies, harnesses for other agents. Primary. Accessed 2026-10-29.
-- **[OpenCode permissions](https://opencode.ai/docs/permissions/) and [tools](https://opencode.ai/docs/tools/).** Permission model and defaults. Primary. Accessed 2026-09-28.
+- **[OpenCode permissions](https://opencode.ai/docs/permissions/).** OpenCode 2 base policy and defaults. Primary. Accessed 2026-12-04.
 - **[OpenCode GitHub docs](https://opencode.ai/docs/github/).** GitHub Actions integration. Primary. Accessed 2026-10-29.
 - **[Anomaly GitHub org](https://github.com/anomalyco).** Current repository location and redirect from `sst/opencode`. Primary. Accessed 2026-11-06.
 - **[Anomaly, OpenCode 2.0](https://anoma.ly/notes/opencode-2-0/).** Shared background service and 2.0 release date. Primary. Accessed 2026-10-29.
@@ -93,6 +93,6 @@ OpenCode is an open-source, model-agnostic coding agent, and Coder provides the 
 - **[Coder docs, Template Optimization](https://coder.com/docs/ai-coder/agents/platform-controls/template-optimization).** Network-level versus command-level boundaries, workspace as the network boundary. Primary. Accessed 2026-10-22.
 - **[Coder docs, Licensing](https://coder.com/docs/admin/licensing).** Offline license validation. Primary. Accessed 2026-09-28.
 - **[coder/coder README](https://github.com/coder/coder).** Platform summary, OpenCode support, no API keys in workspaces. Primary. Accessed 2026-09-28.
-- **[Coder Registry modules](https://registry.coder.com/modules) and [OpenCode module source](https://github.com/coder/registry/blob/main/registry/coder-labs/modules/opencode/main.tf).** OpenCode module. Primary. Accessed 2026-09-28.
+- **[Coder Registry modules](https://registry.coder.com/modules) and [OpenCode module](https://github.com/coder/registry/tree/main/registry/coder-labs/modules/opencode).** Module v1 scope. Primary. Accessed 2026-12-04.
 - **[Coder pricing](https://coder.com/pricing).** Community and Premium tiers. Primary. Accessed 2026-10-29.
 - **[Coder AI Governance message house](../products/coder-ai-governance/message-house.md) and [Packaging](../company/packaging.md).** AI Governance included with Premium, not sold separately. Primary (this repository). Accessed 2026-09-28.

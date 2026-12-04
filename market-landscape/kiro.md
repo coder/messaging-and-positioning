@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-10-12 |
-| Last reviewed | 2026-11-06 |
+| Last reviewed | 2026-12-04 |
 | Category | Complementary |
 
 *Kiro CLI is the successor to the Amazon Q Developer CLI ([Kiro docs](https://kiro.dev/docs/upgrade-guides/migrating-from-q/)), and AWS points Amazon Q Developer customers to Kiro ahead of Q Developer end of support on April 30, 2027 ([AWS](https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/)).*
@@ -33,7 +33,7 @@ Kiro is the AWS agentic development tool developers use to plan and write code, 
 
 - **What it is.** An agentic development tool from AWS with spec-driven development, steering files, hooks, custom agents, sub-agents, and MCP support ([Kiro docs](https://kiro.dev/docs/steering/), [Kiro docs](https://kiro.dev/docs/custom-agents/subagents/), [Kiro docs](https://kiro.dev/docs/mcp/)).
 - **Surfaces.** The IDE and CLI are generally available ([Kiro](https://kiro.dev/blog/general-availability/)). Kiro Web and cloud sessions reached general availability in September 2026 ([Kiro](https://kiro.dev/blog/agentic-engineering-in-the-cloud/)), and Kiro Crew is an open-source agent that runs on the user's own hardware ([Kiro](https://kiro.dev/blog/introducing-kiro-crew/)).
-- **Architecture.** The IDE and CLI run the agent harness locally, and Kiro Web runs it in a managed cloud sandbox in us-east-1 ([Kiro docs](https://kiro.dev/docs/how-kiro-works/), [Kiro docs](https://kiro.dev/docs/web/)). Inference runs on Amazon Bedrock with cross-region inference in US, EU, and GovCloud regions ([Kiro docs](https://kiro.dev/docs/privacy-and-security/data-protection/)).
+- **Architecture.** The IDE and CLI run the agent harness locally, on an SSH host, or in a dev container, and Kiro Web runs it in a managed cloud sandbox in us-east-1 or eu-central-1 ([Kiro docs](https://kiro.dev/docs/ide/remote-development/), [Kiro docs](https://kiro.dev/docs/web/)). Inference runs on Amazon Bedrock with cross-region inference in US, EU, and GovCloud regions ([Kiro docs](https://kiro.dev/docs/privacy-and-security/data-protection/)).
 - **Headless use.** The CLI runs non-interactively with a `KIRO_API_KEY` for pipelines and automation ([Kiro docs](https://kiro.dev/docs/cli/headless/)).
 - **Enterprise controls.** SSO through IAM Identity Center, Okta, or Microsoft Entra ID, admin controls for models, MCP servers, web tools, and API keys, and prompt logging to a customer S3 bucket ([Kiro docs](https://kiro.dev/docs/enterprise/identity-provider/), [Kiro docs](https://kiro.dev/docs/enterprise/governance/), [Kiro docs](https://kiro.dev/docs/enterprise/monitor-and-track/prompt-logging/)).
 - **Target customer.** Individual developers through enterprises, including AWS GovCloud customers ([Kiro pricing](https://kiro.dev/pricing/), [Kiro docs](https://kiro.dev/docs/models/govcloud/)).
@@ -49,8 +49,7 @@ Kiro is the AWS agentic development tool developers use to plan and write code, 
 ## Known Limitations in Kiro's Approach
 
 - **No custom inference endpoint (as of 2026-10-12).** Kiro's IDE and CLI use Kiro's managed model catalog, and Coder's AI Gateway documentation lists Kiro as unsupported because it has no option to override the base URL ([Kiro docs](https://kiro.dev/docs/models/), [AI Gateway client docs](https://coder.com/docs/ai-coder/ai-gateway/clients)). Kiro's admin console and prompt logging cover the model layer instead.
-- **Remote IDE connection uses a community extension (as of 2026-10-12).** Kiro supports Open VSX extensions and treats community remote SSH extensions as third-party ([Kiro docs](https://kiro.dev/docs/upgrade-guides/migrating-from-vscode/)). The Coder Kiro module connects through the Coder Remote extension and the Open VSX `open-remote-ssh` extension ([Coder Registry](https://registry.coder.com/modules/coder/kiro)).
-- **Kiro Web runs in Kiro's cloud (as of 2026-10-12).** Kiro Web sandboxes run in us-east-1, and self-managed GitLab must be reachable from the internet ([Kiro docs](https://kiro.dev/docs/web/), [Kiro docs](https://kiro.dev/docs/web/gitlab/)).
+- **Kiro Web runs in Kiro's cloud (as of 2026-12-04).** Sandboxes reach private networks only through an Enterprise VPC connection in us-east-1, and self-managed GitLab must be internet reachable ([Kiro docs](https://kiro.dev/docs/cloud-sessions/vpc/), [Kiro docs](https://kiro.dev/docs/web/gitlab/)).
 
 ## Common Questions
 
@@ -64,21 +63,22 @@ Kiro is the AWS agentic development tool developers use to plan and write code, 
 
 ## Pricing and Packaging
 
-- **Kiro.** Individuals pick credit tiers from Free to Power. Teams of two or more on profiles that use IAM Identity Center can pool credits at $20 per seat, with 500 monthly credits per seat. Profiles connected directly to an external identity provider can't use credit pooling ([Kiro pricing](https://kiro.dev/pricing/), [Kiro docs](https://kiro.dev/docs/enterprise/credit-pooling/)).
+- **Kiro.** Individuals pick credit tiers from Free to Power. Credit pooling at $20 per seat with 500 monthly credits per seat, for two or more seats, is the only model for new enterprise customers and works outside GovCloud with IAM Identity Center, Okta, or Entra ID ([Kiro pricing](https://kiro.dev/pricing/), [Kiro docs](https://kiro.dev/docs/enterprise/credit-pooling/)).
 - **Coder.** See [coder.com/pricing](https://coder.com/pricing) for current tiers and prices, and [Packaging](../company/packaging.md) for the reasoning behind them. Coder is also available through [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-laypqph2nuvaq).
 
 ## Sources
 
 - **[Kiro docs: How Kiro works](https://kiro.dev/docs/how-kiro-works/).** Primary. Surfaces and where the agent harness runs. Accessed 2026-10-12.
 - **[Kiro: General availability](https://kiro.dev/blog/general-availability/), [Agentic engineering in the cloud](https://kiro.dev/blog/agentic-engineering-in-the-cloud/), [Introducing Kiro Crew](https://kiro.dev/blog/introducing-kiro-crew/).** Primary. Availability of the IDE, CLI, Kiro Web, cloud sessions, and Crew. Accessed 2026-10-12.
-- **[Kiro docs: Web](https://kiro.dev/docs/web/), [Sandbox](https://kiro.dev/docs/web/sandbox/), [Autonomous mode](https://kiro.dev/docs/web/autonomous-mode/), [GitLab](https://kiro.dev/docs/web/gitlab/).** Primary. Kiro Web region, sandboxes, autonomous mode, GitLab reachability. Accessed 2026-10-12.
+- **[Kiro docs: Web](https://kiro.dev/docs/web/), [VPC connections](https://kiro.dev/docs/cloud-sessions/vpc/), [Sandbox](https://kiro.dev/docs/web/sandbox/), [Autonomous mode](https://kiro.dev/docs/web/autonomous-mode/), [GitLab](https://kiro.dev/docs/web/gitlab/).** Primary. Kiro Web regions, VPC connections, sandboxes, autonomous mode, GitLab reachability. Accessed 2026-12-04.
 - **[Kiro docs: Data protection](https://kiro.dev/docs/privacy-and-security/data-protection/), [Models](https://kiro.dev/docs/models/), [GovCloud models](https://kiro.dev/docs/models/govcloud/).** Primary. Bedrock inference regions and managed model catalog. Accessed 2026-10-12.
 - **[Kiro docs: VPC endpoints](https://kiro.dev/docs/privacy-and-security/vpc-endpoints/).** Primary. PrivateLink endpoints and on-premises access. Accessed 2026-10-12.
 - **[Kiro docs: Headless mode](https://kiro.dev/docs/cli/headless/), [Authentication](https://kiro.dev/docs/getting-started/authentication/).** Primary. `KIRO_API_KEY`, device flow, admin enablement. Accessed 2026-10-12.
 - **[Kiro docs: Steering](https://kiro.dev/docs/steering/), [Subagents](https://kiro.dev/docs/custom-agents/subagents/), [MCP](https://kiro.dev/docs/mcp/).** Primary. Agent capabilities. Accessed 2026-10-12.
 - **[Kiro docs: Governance](https://kiro.dev/docs/enterprise/governance/), [Identity provider](https://kiro.dev/docs/enterprise/identity-provider/), [Prompt logging](https://kiro.dev/docs/enterprise/monitor-and-track/prompt-logging/).** Primary. Enterprise controls. Accessed 2026-10-12.
-- **[Kiro docs: Migrating from Q](https://kiro.dev/docs/upgrade-guides/migrating-from-q/), [Migrating from VS Code](https://kiro.dev/docs/upgrade-guides/migrating-from-vscode/).** Primary. Q CLI succession and Open VSX extension support. Accessed 2026-10-12.
-- **[Kiro pricing](https://kiro.dev/pricing/), [Kiro docs: Credit pooling](https://kiro.dev/docs/enterprise/credit-pooling/).** Primary. Individual tiers, credit pooling for teams, two-seat minimum, IAM Identity Center requirement. Accessed 2026-11-06.
+- **[Kiro docs: Migrating from Q](https://kiro.dev/docs/upgrade-guides/migrating-from-q/).** Primary. Q CLI succession. Accessed 2026-10-12.
+- **[Kiro docs: Remote development](https://kiro.dev/docs/ide/remote-development/), [Kiro: Remote workspaces](https://kiro.dev/blog/remote-workspaces/).** Primary. Native Remote SSH, dev containers, and where the agent runs. Accessed 2026-12-04.
+- **[Kiro pricing](https://kiro.dev/pricing/), [Kiro docs: Credit pooling](https://kiro.dev/docs/enterprise/credit-pooling/).** Primary. Individual tiers, credit pooling as the only model for new enterprise customers, two-seat minimum, supported identity providers, GovCloud exclusion. Accessed 2026-12-04.
 - **[AWS: Amazon Q Developer end of support](https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/).** Primary. Signup cutoff, end of support date, Kiro as successor. Accessed 2026-10-12.
 - **[AWS What's New: Kiro FedRAMP High and DoD IL-4/5 in GovCloud](https://aws.amazon.com/about-aws/whats-new/2026/06/kiro-fedramp-high-dod-il-4-5-govcloud-us/).** Primary. GovCloud authorization. Accessed 2026-10-12.
 - **[Coder Registry: Kiro module](https://registry.coder.com/modules/coder/kiro), [Kiro CLI module](https://registry.coder.com/modules/harleylrn/kiro-cli).** Primary. Kiro IDE connection, MCP configuration, CLI install. Accessed 2026-10-12.
