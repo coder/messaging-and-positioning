@@ -6,7 +6,7 @@
 | Last reviewed | 2026-12-04 |
 | Category | Complementary |
 
-*Cursor is made by Anysphere, Inc., which SpaceX acquired in August 2026 ([Cursor blog](https://cursor.com/blog/joining-spacex)). The product name is unchanged.*
+*Cursor is now Grok Build ([Grok News](https://grok.com/news/cursor-is-now-grok-build)). SpaceX acquired its maker, Anysphere, Inc., in August 2026 ([Cursor blog](https://cursor.com/blog/joining-spacex)). This file uses Cursor, the name in Coder's docs.*
 
 ## One-Line Positioning
 
@@ -61,7 +61,7 @@ Cursor provides the AI coding experience, agent orchestration, and inference, an
 - **Does Cursor become fully self-hosted with Coder?** No. The execution environment is self-hosted, while Cursor's orchestration and inference remain cloud-hosted ([Coder docs](https://coder.com/docs/ai-coder/agent-relay/cursor)).
 - **Does Coder AI Gateway sit in Cursor's inference path?** No. Coder doesn't proxy or observe Cursor's model inference in the Agent Relay integration ([Coder docs](https://coder.com/docs/ai-coder/agent-relay/cursor)).
 - **Cursor already supports self-hosted workers. Why add Coder?** Cursor's reference architectures leave the worker image, infrastructure, secrets, scaling, and validation to the customer ([Cursor docs](https://cursor.com/docs/cloud-agent/self-hosted/integrations)). Coder provides that as a platform with templates that set workspace network policy, ephemeral per-session workspaces, RBAC, and audit logging ([Coder blog](https://coder.com/blog/introducing-agent-relay-cloud-hosted-agents-self-hosted-execution)).
-- **Do we need Coder if Cursor-hosted Cloud Agents meet our requirements?** Probably not for execution alone. Cursor states its hosted agents are sufficient for over 80% of its customers and that self-hosting is usually driven by compliance or security policy ([Cursor docs](https://cursor.com/docs/cloud-agent/choose-runtime)). Coder is relevant when execution must happen on infrastructure the organization controls, or when the organization wants one governed platform for Cursor and other agents.
+- **Do we need Coder if Cursor-hosted Cloud Agents meet our requirements?** Probably not for execution alone. Cursor states managed Cloud Agents cover the requirements of most teams and that self-hosting usually comes from a compliance or security policy ([Cursor docs](https://cursor.com/docs/cloud-agent/choose-runtime)). Coder is relevant when execution must happen on infrastructure the organization controls, or when the organization wants one governed platform for Cursor and other agents.
 - **Can we run Cursor, Coder Agents, and other agents at the same time?** Yes. Coder is agent-agnostic and supports multiple agent experiences on the same workspaces ([Agent Relay for Cursor FAQ](../products/coder-agent-relay/cursor-faq.md)).
 
 ## Pricing and Packaging
@@ -76,7 +76,7 @@ Cursor provides the AI coding experience, agent orchestration, and inference, an
 - **[Cursor Docs: Self-Hosted Machines](https://cursor.com/docs/cloud-agent/self-hosted).** Primary. Execution split, data sent to Cursor, when to self-host. Accessed 2026-09-28.
 - **[Cursor Docs: Self-Hosted Agents (Team Pools)](https://cursor.com/docs/cloud-agent/self-hosted/pool).** Primary. Pools are Enterprise-only, agent loop stays in Cursor's cloud, outbound-only workers. Accessed 2026-09-28.
 - **[Cursor Docs: Integrations](https://cursor.com/docs/cloud-agent/self-hosted/integrations).** Primary. Coder listed as a partner, customer owns worker infrastructure. Accessed 2026-09-28.
-- **[Cursor Docs: Choose where Cloud Agents run](https://cursor.com/docs/cloud-agent/choose-runtime).** Primary. Hosted VMs, My Machines limits, 80% sufficiency statement. Accessed 2026-09-28.
+- **[Cursor Docs: Choose where Cloud Agents run](https://cursor.com/docs/cloud-agent/choose-runtime).** Primary. Hosted VMs, My Machines limits, managed Cloud Agents cover most teams. Accessed 2026-12-04.
 - **[Cursor Docs: Welcome](https://docs.cursor.com/welcome).** Primary. Product description. Accessed 2026-09-28.
 - **[Cursor Docs: Enterprise](https://cursor.com/docs/enterprise).** Primary. Enterprise controls. Accessed 2026-09-28.
 - **[Cursor Docs: Privacy and Data Governance](https://cursor.com/docs/enterprise/privacy-and-data-governance).** Primary. Data flows to model providers. Accessed 2026-09-28.
@@ -85,6 +85,7 @@ Cursor provides the AI coding experience, agent orchestration, and inference, an
 - **[Cursor Enterprise](https://cursor.com/enterprise).** Primary. AWS hosting, no on-premises deployment. Accessed 2026-09-28.
 - **[Cursor Pricing](https://cursor.com/pricing), [Team Pricing](https://cursor.com/docs/account/teams/pricing), [Models and Pricing](https://cursor.com/docs/models-and-pricing).** Primary. The X Subscription plans, current and legacy Teams seat prices, Cursor Token Rate. Accessed 2026-10-29.
 - **[Cursor Blog: Cursor is now a part of SpaceX](https://cursor.com/blog/joining-spacex).** Primary. Acquisition by SpaceX, August 2026. Accessed 2026-11-06.
+- **[Grok News: Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build).** Primary. Rename to Grok Build, November 30, 2026. Accessed 2026-12-04.
 - **[Cursor Docs: CLI](https://cursor.com/docs/cli/overview).** Primary. CLI surface. Accessed 2026-11-06.
 - **[Coder Docs: Agent Relay](https://coder.com/docs/@main/agent-relay) and [Agent Relay for Cursor](https://coder.com/docs/@main/agent-relay/cursor).** Primary. Architecture, beta status, Premium license, inference not proxied, Cursor Enterprise plan requirement. Accessed 2026-11-06.
 - **[Coder Blog: Introducing Agent Relay](https://coder.com/blog/introducing-agent-relay-cloud-hosted-agents-self-hosted-execution).** Primary. Governance applied automatically, Claude Code integration. Accessed 2026-09-28.
