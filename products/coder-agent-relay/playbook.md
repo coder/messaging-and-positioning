@@ -142,6 +142,7 @@ See the message house's [Buyer Personas](./message-house.md#buyer-personas) for 
 
 See the message house's [Competitive Position](./message-house.md#competitive-position) for the full narrative.
 
+
 - **DIY self-hosted workers.** Grok Build pools and Claude Code self-hosted environments leave the worker image, infrastructure, scaling, and cleanup to the customer. Agent Relay provides that as a governed platform. See [Coder and Grok Build (formerly Cursor)](../../market-landscape/cursor.md) and [Coder and Claude Code](../../market-landscape/claude-code.md).
 - **Provider-hosted execution.** Grok Build recommends its managed cloud agents for most teams ([Grok Build docs](https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/choose-runtime)). Agent Relay matters when execution must run on infrastructure the organization controls.
 - **Sandbox platforms.** Services like Daytona and E2B can run provider workers, but the control plane may stay with the vendor and the environments differ from the ones developers use. See [Coder and Daytona](../../market-landscape/daytona.md) and [Coder and E2B](../../market-landscape/e2b.md).

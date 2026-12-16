@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-10-12 |
-| Last reviewed | 2026-11-06 |
+| Last reviewed | 2026-12-04 |
 | Category | Competitive |
 
 *This page covers virtual desktop infrastructure (VDI) and desktop as a service (DaaS) as a category rather than a single vendor. Examples include Citrix DaaS and Citrix Virtual Apps and Desktops, Omnissa Horizon (formerly VMware Horizon), Azure Virtual Desktop, Amazon WorkSpaces, and Windows 365. Windows 365 is also Microsoft's recommended path for developers leaving Microsoft Dev Box, which [Coder, Microsoft Dev Box, and Windows 365](microsoft-dev-box.md) covers in detail. VDI competes with Coder only where it hosts developers. For other employees and desktop applications, the two solve different problems.*
@@ -117,3 +117,4 @@ VDI streams a general-purpose desktop to any employee for any application, while
 - **[Coder, a better VDI alternative for developers (Coder Blog)](https://coder.com/blog/coder-better-vdi-alternative-for-developers) and [The modern alternative to VDI for developers (Coder Blog)](https://coder.com/blog/the-modern-alternative-to-vdi-for-developers).** Local rendering in browser-based VS Code, Coder and Island approach, and Island's browser-level copy, paste, and file transfer controls. Used for claims about Coder and the Coder and Island pairing only. Primary (Coder). Accessed 2026-10-12.
 - **[Coder pricing](https://coder.com/pricing).** Editions. Primary. Accessed 2026-10-12.
 - **[Coder Workspaces message house](../products/coder-workspaces/message-house.md), [Coder Workspaces FAQ](../products/coder-workspaces/faq.md), [Why Coder](../company/why-coder.md), [Ideal Customer Profile](../company/ideal-customer-profile.md).** Coder capabilities, supported IDEs and workload types, governance, positioning. Primary (Coder). Accessed 2026-10-12.
+- **[Comparing Coder with Other Development Environments (coder.com)](https://coder.com/solutions/workspaces/compare#windows-365-vdi).** Coder's public comparison page, Windows 365 and VDI section. Primary (Coder). Accessed 2026-12-04.

@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Date generated | 2026-09-28 |
-| Last reviewed | 2026-11-06 |
+| Last reviewed | 2026-12-04 |
 | Category | Competitive |
 
 *Devin is built by Cognition. Devin Desktop is the next generation of the editor formerly called Windsurf ([Cognition blog](https://cognition.com/blog/introducing-devin-desktop)).*
@@ -60,7 +60,7 @@ Devin is an autonomous coding agent whose reasoning layer always runs in Cogniti
 ## Known Limitations in Devin's Approach
 
 - **Reasoning layer is always vendor-hosted (as of 2026-09-28).** Cognition documents that the brain always resides in Cognition's cloud, including in Customer Dedicated Deployment and Outposts ([Devin enterprise deployment docs](https://docs.devin.ai/enterprise/deployment/overview), [Devin Outposts docs](https://docs.devin.ai/cloud/outposts/overview)).
-- **The VPC option is hosted by Cognition (as of 2026-09-28).** The dedicated deployment is a single-tenant VPC that Cognition hosts and manages, connected to the customer's network by PrivateLink or IPSec, rather than a VPC the customer owns ([Devin enterprise deployment docs](https://docs.devin.ai/enterprise/deployment/overview)). Cognition's marketing page states that Devboxes are "deployed within your Virtual Private Cloud," which reads differently from the docs ([Devin Enterprise](https://devin.ai/enterprise)). This page follows the more specific docs language; buyers should confirm directly with Cognition.
+- **The VPC option is hosted by Cognition (as of 2026-12-04).** The dedicated deployment is a single-tenant VPC that Cognition hosts and manages, connected to the customer's network by PrivateLink or IPSec, rather than a VPC the customer owns ([Devin enterprise deployment docs](https://docs.devin.ai/enterprise/deployment/overview)). Cognition's pricing page lists "Deploy in your virtual private cloud (VPC)" for Enterprise, which reads differently from the docs ([Devin pricing](https://devin.ai/pricing)). This page follows the more specific docs language; buyers should confirm directly with Cognition.
 - **Outposts shifts operations to the customer (as of 2026-09-28).** Cognition states Outposts requires teams to secure and operate their own VMs at scale, and recommends the Dedicated Tenant for security-conscious customers ([Devin Outposts docs](https://docs.devin.ai/cloud/outposts/overview)).
 - **Browser access to a Cognition domain (as of 2026-09-28).** In dedicated deployments, user workstations must reach `*.devinapps.com` over HTTPS for the IDE and browser viewer ([Devin enterprise deployment docs](https://docs.devin.ai/enterprise/deployment/overview)).
 - **Air-gapped support is scoped to the CLI and editor, in beta (as of 2026-11-06).** Cognition documents an air-gapped beta of Devin Desktop and Devin CLI that runs on customer-hosted model endpoints ([Devin air-gapped docs](https://docs.devin.ai/federal/air-gapped/overview)), and its federal FAQ still describes those versions as being finalized ([Devin federal FAQs](https://docs.devin.ai/federal/faqs)). Neither source documents an air-gapped option for the Devin Cloud agent, whose brain stays in Cognition's cloud.
@@ -79,11 +79,11 @@ Devin is an autonomous coding agent whose reasoning layer always runs in Cogniti
 
 - **Vendor-hosted orchestration is acceptable.** Organizations whose security review permits agent reasoning in a vendor cloud, and whose code hosts are public or IP-allowlisted, fit Enterprise Cloud ([Devin enterprise deployment docs](https://docs.devin.ai/enterprise/deployment/overview)).
 - **No platform team to operate infrastructure.** Teams that want a managed service over running their own control plane may prefer Devin's hosted models ([Devin enterprise deployment docs](https://docs.devin.ai/enterprise/deployment/overview)).
-- **Individuals and small teams.** Self-serve plans cover individual developers and teams of up to 200 users ([Devin pricing](https://devin.ai/pricing)).
+- **Individuals and small teams.** Self-serve plans cover individual developers and teams of up to 100 members ([Devin pricing](https://devin.ai/pricing)).
 
 ## Pricing and Packaging
 
-- **Devin.** Free, Pro ($20 per month), Max ($200 per month), Teams ($80 per month plus $40 per full developer seat, up to 200 users), and Enterprise ("Let's talk"). Enterprise lists a dedicated deployment option and SAML/OIDC SSO ([Devin pricing](https://devin.ai/pricing)). Enterprise customers are billed in ACUs at the rate on their order form ([Devin Enterprise billing docs](https://docs.devin.ai/admin/billing/enterprise)).
+- **Devin.** Free, Pro ($20 per month), Max ($200 per month), Teams (a flat $80 per month in shared usage credits for up to 100 members, with no per-seat price), and Enterprise ("Let's talk"). Teams includes SAML/OIDC SSO, and Enterprise adds SCIM, role-based access control, and a dedicated deployment option ([Devin pricing](https://devin.ai/pricing)). Enterprise customers are billed in ACUs at the rate on their order form ([Devin Enterprise billing docs](https://docs.devin.ai/admin/billing/enterprise)).
 - **Coder.** Community is free. Premium and AI Premium are sales-led. AI Premium removes the 5 concurrent Coder Agents cap on Community and Premium ([Coder pricing](https://coder.com/pricing)). Customers also run Coder on their own infrastructure, so compute and model costs are paid to their own providers ([AWS Marketplace, Coder Premium](https://aws.amazon.com/marketplace/pp/prodview-laypqph2nuvaq)). See [Packaging](../company/packaging.md).
 
 ## Sources
@@ -91,14 +91,14 @@ Devin is an autonomous coding agent whose reasoning layer always runs in Cogniti
 - **[Devin Enterprise Deployment docs](https://docs.devin.ai/enterprise/deployment/overview).** Brain and Devbox architecture, Enterprise Cloud and Customer Dedicated Deployment, PrivateLink and IPSec, devinapps.com requirement, per-session containers in Cognition's tenant, FAQ on third-party LLM API keys. Primary. Accessed 2026-09-28.
 - **[Devin Customer Managed Keys docs](https://docs.devin.ai/enterprise/security-access/security/customer-managed-keys).** Default Cognition-managed encryption, CMK via Enterprise Assured. Primary. Accessed 2026-09-28.
 - **[Devin Outposts docs](https://docs.devin.ai/cloud/outposts/overview).** Customer-operated execution, brain in Devin's cloud, operational responsibility. Primary. Accessed 2026-09-28.
-- **[Devin Enterprise page](https://devin.ai/enterprise).** Marketing VPC language, Forward Deployed Engineer. Primary. Accessed 2026-09-28.
+- **[Devin Enterprise page](https://devin.ai/enterprise).** Forward Deployed Engineer. Primary. Accessed 2026-12-04.
 - **[Devin Government page](https://devin.ai/government).** On-prem and air-gapped for CLI and IDE, customer-approved model endpoints. Primary. Accessed 2026-09-28.
 - **[Devin federal docs](https://docs.devin.ai/federal/introduction).** AWS GovCloud deployment, fixed-price delivery. Primary. Accessed 2026-09-28.
 - **[Devin federal FAQs](https://docs.devin.ai/federal/faqs) and [air-gapped Devin Desktop and CLI docs](https://docs.devin.ai/federal/air-gapped/overview).** Air-gapped Desktop and CLI beta on customer-hosted model endpoints, FAQ finalization wording. Primary. Accessed 2026-11-06.
 - **[Cognition blog, FedRAMP High In-Process](https://cognition.com/blog/devin-fedramp-high-in-process).** Federal authorization status. Primary. Accessed 2026-09-28.
 - **[Cognition blog index](https://cognition.com/blog).** SWE model releases. Primary. Accessed 2026-09-28.
 - **[FedRAMP Marketplace, Cognition Platform](https://www.fedramp.gov/marketplace/products/FR2627211780/).** Marketplace listing. Primary (government registry). Accessed 2026-09-28.
-- **[Devin pricing](https://devin.ai/pricing).** Plans and Enterprise features. Primary. Accessed 2026-09-28.
+- **[Devin pricing](https://devin.ai/pricing).** Plans, flat Teams pricing, Enterprise features, and VPC deployment row. Primary. Accessed 2026-12-04.
 - **[AWS Marketplace, Devin](https://aws.amazon.com/marketplace/pp/prodview-yt3ntkdpdjdgm).** Product surfaces, target industries. Primary (vendor listing). Accessed 2026-09-28.
 - **[Cognition blog, Introducing Devin Desktop](https://cognition.com/blog/introducing-devin-desktop).** Devin Desktop as the next generation of Windsurf. Primary. Accessed 2026-10-29.
 - **[Devin Enterprise billing docs](https://docs.devin.ai/admin/billing/enterprise).** Enterprise ACU billing. Primary. Accessed 2026-10-29.
