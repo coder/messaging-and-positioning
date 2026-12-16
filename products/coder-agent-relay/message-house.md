@@ -6,7 +6,7 @@ Agent Relay is part of the Multiply stage of the [customer journey](../../compan
 
 ### Without Agent Relay
 
-Developers want the cloud agent experience tools like Cursor Cloud Agents and Claude Code deliver. Enterprises may be comfortable adopting SaaS orchestration, but not agent execution that happens outside infrastructure they control. Security and platform teams need control over where code is accessed, where commands run, and what internal systems agents can reach, and today that's an architectural mismatch, not a product problem with any one tool.
+Developers want the cloud agent experience tools like Grok Build cloud agents (formerly Cursor cloud agents) and Claude Code deliver. Enterprises may be comfortable adopting SaaS orchestration, but not agent execution that happens outside infrastructure they control. Security and platform teams need control over where code is accessed, where commands run, and what internal systems agents can reach, and today that's an architectural mismatch, not a product problem with any one tool.
 
 - Developers adopt cloud-hosted agents on their own if the enterprise doesn't provide an approved path, and that's how shadow AI proliferates.
 - Enterprises that could otherwise adopt a cloud agent platform hold back specifically because execution happens outside infrastructure they control.
@@ -25,17 +25,17 @@ Agent adoption is moving fast. Enterprises need an approved path to the cloud ag
 
 ### Why Agent Relay?
 
-Agent Relay creates that approved path without changing the agent experience developers already want. It connects cloud-hosted agent sessions, from Cursor Cloud Agents or Claude Code, to self-hosted Coder Workspaces on infrastructure the enterprise controls. The agent's orchestration and model inference stay with the provider; execution, where the agent accesses code, runs commands, and reaches internal systems, happens inside a governed Coder workspace. Agent Relay itself is the means, not the end: the value customers are buying is the Coder infrastructure underneath, self-hosting, neutrality, standardization, connectivity, and governance, that already works for human developers and now extends to agents.
+Agent Relay creates that approved path without changing the agent experience developers already want. It connects cloud-hosted agent sessions, from Grok Build cloud agents or Claude Code, to self-hosted Coder Workspaces on infrastructure the enterprise controls. The agent's orchestration and model inference stay with the provider; execution, where the agent accesses code, runs commands, and reaches internal systems, happens inside a governed Coder workspace. Agent Relay itself is the means, not the end: the value customers are buying is the Coder infrastructure underneath, self-hosting, neutrality, standardization, connectivity, and governance, that already works for human developers and now extends to agents.
 
 ## Messaging Statement
 
 ### Short
 
-Agent Relay connects cloud-hosted AI agents, like Cursor Cloud Agents and Claude Code, to secure, self-hosted Coder Workspaces on infrastructure the enterprise controls. Developers keep the cloud agent experience they want; platform and security teams get the execution control, isolation, and auditability they require. Neither side has to compromise.
+Agent Relay connects cloud-hosted AI agents, like Grok Build cloud agents and Claude Code, to secure, self-hosted Coder Workspaces on infrastructure the enterprise controls. Developers keep the cloud agent experience they want; platform and security teams get the execution control, isolation, and auditability they require. Neither side has to compromise.
 
 ### Medium
 
-Enterprises face a choice that shouldn't have to be a trade-off: give developers the cloud AI agents they want, or maintain control over where that agent's work actually happens. Agent Relay resolves that tension. It's a broker that connects cloud-hosted agent sessions from providers like Cursor and Claude Code to ephemeral, self-hosted Coder Workspaces, provisioned, governed, and torn down automatically as sessions start and end.
+Enterprises face a choice that shouldn't have to be a trade-off: give developers the cloud AI agents they want, or maintain control over where that agent's work actually happens. Agent Relay resolves that tension. It's a broker that connects cloud-hosted agent sessions from providers like Grok Build and Claude Code to ephemeral, self-hosted Coder Workspaces, provisioned, governed, and torn down automatically as sessions start and end.
 
 Orchestration and model inference stay with the agent provider; execution happens inside infrastructure the enterprise already trusts, with the same governance, identity, and network controls Coder already provides for human developers. The result is an approved path to the agents developers already want, on infrastructure security and platform teams can actually control.
 
@@ -51,7 +51,7 @@ Orchestration and model inference stay with the agent provider; execution happen
 
 ### Use Case 1: Cloud Agent Adoption Without Losing Execution Control
 
-**Desired Outcome:** Give developers access to cloud-hosted agents like Cursor Cloud Agents and Claude Code without agent execution happening outside infrastructure the enterprise controls.
+**Desired Outcome:** Give developers access to cloud-hosted agents like Grok Build cloud agents and Claude Code without agent execution happening outside infrastructure the enterprise controls.
 
 **Challenges:** Cloud agent platforms orchestrate and execute in the provider's cloud. Enterprises with strict requirements around source code, execution, or private system access can't accept that model, even if they're otherwise comfortable with SaaS.
 
@@ -75,17 +75,17 @@ Orchestration and model inference stay with the agent provider; execution happen
 
 ## Value Props / Differentiators
 
-- **Best-of-breed agent experience, self-hosted execution**: Developers keep the Cursor or Claude Code experience they already want. The enterprise keeps control over where that agent's work actually happens.
+- **Best-of-breed agent experience, self-hosted execution**: Developers keep the Grok Build or Claude Code experience they already want. The enterprise keeps control over where that agent's work actually happens.
 - **Solves the scale problem DIY can't**: Wiring up a few self-hosted machines to a cloud agent works at small scale. Agent Relay is built for bursts of hundreds or thousands of agent sessions competing for governed workspaces at once.
 - **Zero-incremental-platform for existing Coder customers**: Organizations already running Coder extend to cloud-hosted agents using the templates, RBAC, and audit infrastructure they already manage, no new platform or security review required.
-- **Provider-agnostic by design**: Cursor and Claude Code are supported today; the underlying architecture is built to support additional cloud-hosted agent providers as they enable self-hosted execution.
+- **Provider-agnostic by design**: Grok Build and Claude Code are supported today; the underlying architecture is built to support additional cloud-hosted agent providers as they enable self-hosted execution.
 - **Out of the data path once connected**: Agent Relay brokers the initial session-to-workspace connection, then steps back to managing the workspace's lifecycle. It isn't a proxy sitting between the agent and its work.
 
 ## Supporting Features
 
 ### Division of Labor
 
-Cloud agent providers (Cursor, Claude Code) continue to deliver the agent experience, cloud-hosted orchestration, model inference, and developer workflow. Coder provides the self-hosted execution layer: customer-controlled workspaces, compute and environment lifecycle, and the networking, access, policy, and governance controls the enterprise already trusts.
+Cloud agent providers (Grok Build, Claude Code) continue to deliver the agent experience, cloud-hosted orchestration, model inference, and developer workflow. Coder provides the self-hosted execution layer: customer-controlled workspaces, compute and environment lifecycle, and the networking, access, policy, and governance controls the enterprise already trusts.
 
 ### How It Works
 
@@ -106,7 +106,7 @@ Workspace-level controls, network policy, secrets management, and RBAC, apply to
 
 - **Not fully self-hosted or air-gapped today**: Orchestration and model inference remain in the agent provider's cloud. Agent Relay governs execution, not the entire stack. Organizations that require everything, including inference, inside their perimeter (common in government and defense) are not a fit for this architecture today.
 - **Addresses execution control, not a full regulatory review**: Frameworks like the EU's DORA or the UK's FCA/PRA operational resilience regime introduce third-party risk, concentration risk, and resilience requirements that go beyond where execution happens. Agent Relay solves the execution-control piece of that equation, not the entire compliance picture.
-- **Beta**: Agent Relay is in beta and requires a Premium license, currently supporting Cursor and Claude Code as cloud agent providers.
+- **Premium license and supported providers**: Agent Relay requires a Premium license and currently supports Grok Build and Claude Code as cloud agent providers.
 
 ## Competitive Position
 
@@ -118,7 +118,7 @@ Workspace-level controls, network policy, secrets management, and RBAC, apply to
 
 **Best-fit customers:**
 
-- Want or already use a supported cloud agent (Cursor, Claude Code)
+- Want or already use a supported cloud agent (Grok Build, Claude Code)
 - Operate primarily on self-hosted infrastructure
 - Have strict requirements around source code or execution
 - Need agents to access private tools, dependencies, or internal systems
@@ -152,15 +152,15 @@ Agent Relay is a zero-incremental-platform for existing Coder customers: it exte
 
 ### Caring Provider
 
-**Common pain points:** Wanting to give developers the Cursor or Claude Code experience they're asking for, but being blocked by security or platform team concerns. Having to choose between the agent experience developers want and the infrastructure the organization will approve.
+**Common pain points:** Wanting to give developers the Grok Build or Claude Code experience they're asking for, but being blocked by security or platform team concerns. Having to choose between the agent experience developers want and the infrastructure the organization will approve.
 
-Agent Relay doesn't change the agent experience developers already want. They keep using Cursor or Claude Code exactly as they would otherwise; the difference is invisible to them, since the agent's execution happens inside a Coder workspace behind the scenes. Platform teams and developers get to want the same thing at the same time, instead of trading one off against the other.
+Agent Relay doesn't change the agent experience developers already want. They keep using Grok Build or Claude Code exactly as they would otherwise; the difference is invisible to them, since the agent's execution happens inside a Coder workspace behind the scenes. Platform teams and developers get to want the same thing at the same time, instead of trading one off against the other.
 
 ## Vertical Messaging
 
 ### Financial Services
 
-Agent Relay gives financial services organizations a way to adopt cloud agents like Cursor Cloud Agents while keeping execution inside infrastructure they control. This addresses the execution-control piece of frameworks like the EU's DORA or the UK's FCA/PRA operational resilience regime, though organizations should evaluate it as one part of a broader third-party risk and resilience program, not a complete regulatory solution on its own.
+Agent Relay gives financial services organizations a way to adopt cloud agents like Grok Build cloud agents while keeping execution inside infrastructure they control. This addresses the execution-control piece of frameworks like the EU's DORA or the UK's FCA/PRA operational resilience regime, though organizations should evaluate it as one part of a broader third-party risk and resilience program, not a complete regulatory solution on its own.
 
 ### Healthcare and Insurance
 
@@ -168,9 +168,9 @@ Agent Relay lets healthcare and insurance organizations give developers access t
 
 ## Partner Narrative
 
-### Cursor
+### Grok Build (formerly Cursor)
 
-Cursor delivers the cloud agent experience and orchestration developers already want; Coder governs where that agent executes. Neither side has to change what it does well. Customers get the best-of-breed agent experience they're asking for, executing on infrastructure their platform and security teams can actually approve. Cursor's integration with Coder is designed to unlock enterprise accounts that an execution-in-the-cloud-only model couldn't reach on its own, particularly in financial services and other regulated industries.
+Grok Build delivers the cloud agent experience and orchestration developers already want; Coder governs where that agent executes. Neither side has to change what it does well. Customers get the best-of-breed agent experience they're asking for, executing on infrastructure their platform and security teams can actually approve. Grok Build's integration with Coder is designed to unlock enterprise accounts that an execution-in-the-cloud-only model couldn't reach on its own, particularly in financial services and other regulated industries.
 
 ### Anthropic (Claude Code)
 
