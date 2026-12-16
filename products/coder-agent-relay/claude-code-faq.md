@@ -106,10 +106,10 @@ The Claude Code integration is the right fit when a customer wants the Claude Co
 No. Claude Code's developer experience, agent orchestration, and inference remain cloud-hosted. The integration changes where Claude Code agents execute by allowing those workloads to run inside self-hosted Coder workspaces on customer-controlled infrastructure.
 
 **Is this available today?**
-The Claude Code integration uses Coder Agent Relay to connect Claude Code cloud agent sessions with self-hosted Coder workspaces. Agent Relay is in beta and requires a Premium license.
+The Claude Code integration uses Coder Agent Relay to connect Claude Code cloud agent sessions with self-hosted Coder workspaces. Agent Relay is generally available and requires a Premium license.
 
 **How can a customer get access?**
-Agent Relay is in open beta, so any Coder Premium customer with an Anthropic Team or Enterprise plan can set it up themselves by following the [Agent Relay docs](https://coder.com/docs/@main/agent-relay). Customers share feedback through their usual customer success channels, and customers without Premium can [request a Premium trial](https://coder.com/trial).
+Agent Relay is generally available, so any Coder Premium customer with an Anthropic Team or Enterprise plan can set it up themselves by following the [Agent Relay docs](https://coder.com/docs/@main/agent-relay). Customers get help through their usual customer success channels, and customers without Premium can [request a Premium trial](https://coder.com/trial).
 
 **Is Agent Relay specific to Claude Code?**
 No. Agent Relay is Coder infrastructure for connecting supported cloud-hosted AI agents with self-hosted execution environments on Coder. Agent Relay's underlying architecture can support other cloud-hosted agent providers as they enable self-hosted execution environments.
@@ -130,7 +130,7 @@ Claude Code with Agent Relay is a strong fit when an organization wants the Clau
 Yes. Coder is designed to provide a common infrastructure layer for developers and AI agents rather than require organizations to standardize on a single agent harness. Customers can support multiple agent experiences while using Coder to standardize the development environments and infrastructure where those agents execute.
 
 **Will Coder work with cloud agent providers beyond Anthropic?**
-Yes. Coder is designed to remain agent-agnostic, and Agent Relay provides an architecture for connecting cloud-hosted agents to self-hosted Coder environments. Support for additional providers will depend on their ability to support self-hosted execution and specific product integrations. Cursor and Claude Code are supported today, and other providers, such as Codex cloud and Devin Outposts, are not.
+Yes. Coder is designed to remain agent-agnostic, and Agent Relay provides an architecture for connecting cloud-hosted agents to self-hosted Coder environments. Support for additional providers will depend on their ability to support self-hosted execution and specific product integrations. Grok Build (formerly Cursor) and Claude Code are supported today, and other providers, such as Codex cloud and Devin Outposts, are not.
 
 ## Frequently Misunderstood Concepts
 
